@@ -1,0 +1,10 @@
+{
+  "description": "Help teachers and school administrators record daily student attendance, manage student records, and track attendance trends with clear reports and insights.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
