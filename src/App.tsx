@@ -95,12 +95,12 @@ function Login({ onLogin }: { onLogin: () => void }) {
             </label>
             <label className="block text-sm font-semibold text-slate-700">Password
               <div className="relative mt-2">
-                <input className="form-field pr-14" type={showPassword ? "text" : "password"} defaultValue="password123" required />
+                <input style={{ boxShadow: "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.623 -0.0378409 -0.210628 / 0.1) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0px 0px 0px" }} className="form-field pr-14" type={showPassword ? "text" : "password"} defaultValue="password123" required />
                 <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-semibold text-blue-600">{showPassword ? "Hide" : "Show"}</button>
               </div>
             </label>
             <div className="flex items-center justify-between text-sm">
-              <label className="flex items-center gap-2 text-slate-500"><input type="checkbox" defaultChecked className="accent-blue-600"/> Remember me</label>
+              <label className="flex items-center gap-2 text-slate-500 flex-row"><input type="checkbox" defaultChecked className="accent-blue-600"/> Remember me</label>
               <button type="button" className="font-semibold text-blue-600 hover:text-blue-700">Forgot password?</button>
             </div>
             <button className="w-full rounded-xl bg-blue-600 px-5 py-3.5 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700">Sign in to SmartAttend</button>
